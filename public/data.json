@@ -3,7 +3,7 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1730426917926_7UlgiCIixhiZ.jpg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-02T09:51:04Z",
+  "last_updated": "2026-12-03T14:12:59Z",
   "record": {
     "matches": 125,
     "won": 75,
@@ -421,7 +421,7 @@
       "name": "Saurabh(SKP)",
       "sub_title": "BAT,WK",
       "profile_url": "https://cricheroes.in/player-profile/3760730/stats",
-      "profile_pic_url": "https://media.cricheroes.in/user_profile/1795845080406_56ojPqZJ2OYn.jpeg",
+      "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
       "is_captain": false,
       "is_verified": true
     },
@@ -2334,7 +2334,7 @@
         "player_id": 3760730,
         "player_name": "Saurabh(SKP)",
         "stat": "775 runs",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1795845080406_56ojPqZJ2OYn.jpeg",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
         "rank": 9,
         "profile": "BATTING"
       },
@@ -3000,7 +3000,7 @@
         "player_id": 3760730,
         "player_name": "Saurabh(SKP)",
         "stat": "3 wkts",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1795845080406_56ojPqZJ2OYn.jpeg",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
         "rank": 31,
         "profile": "BOWLING"
       },
@@ -3154,7 +3154,7 @@
         "player_id": 3760730,
         "player_name": "Saurabh(SKP)",
         "stat": "175 dismissals",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1795845080406_56ojPqZJ2OYn.jpeg",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
         "rank": 1,
         "profile": "FIELDING"
       },
