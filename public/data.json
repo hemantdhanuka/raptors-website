@@ -3,7 +3,7 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1796556341089_9DaCHMt4ux8H.jpeg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-11T08:46:29Z",
+  "last_updated": "2026-12-12T04:52:58Z",
   "record": {
     "matches": 126,
     "won": 76,
@@ -2239,7 +2239,7 @@
     },
     {
       "label": "Upcoming",
-      "value": "1"
+      "value": "0"
     },
     {
       "label": "Won",
@@ -3373,18 +3373,18 @@
         "profile": "FIELDING"
       },
       {
-        "player_id": 25191386,
-        "player_name": "Darshan Deshmane",
-        "stat": "2 dismissals",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1701841818374_P9tHbeS770lR.jpeg",
-        "rank": 27,
-        "profile": "FIELDING"
-      },
-      {
         "player_id": 15990129,
         "player_name": "Kd",
         "stat": "2 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/default/user_profile.png",
+        "rank": 27,
+        "profile": "FIELDING"
+      },
+      {
+        "player_id": 25191386,
+        "player_name": "Darshan Deshmane",
+        "stat": "2 dismissals",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1701841818374_P9tHbeS770lR.jpeg",
         "rank": 28,
         "profile": "FIELDING"
       },
