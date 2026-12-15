@@ -3,7 +3,7 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1796556341089_9DaCHMt4ux8H.jpeg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-15T00:00:03Z",
+  "last_updated": "2026-12-15T19:03:05Z",
   "record": {
     "matches": 126,
     "won": 76,
@@ -75,15 +75,6 @@
       "is_verified": true
     },
     {
-      "player_id": 22015349,
-      "name": "Anurag Singh",
-      "sub_title": "",
-      "profile_url": "https://cricheroes.in/player-profile/22015349/stats",
-      "profile_pic_url": "https://media.cricheroes.in/default/user_profile.png",
-      "is_captain": false,
-      "is_verified": false
-    },
-    {
       "player_id": 22705239,
       "name": "Arjun",
       "sub_title": "",
@@ -107,15 +98,6 @@
       "sub_title": "",
       "profile_url": "https://cricheroes.in/player-profile/25191386/stats",
       "profile_pic_url": "https://media.cricheroes.in/user_profile/1701841818374_P9tHbeS770lR.jpeg",
-      "is_captain": false,
-      "is_verified": true
-    },
-    {
-      "player_id": 50202330,
-      "name": "FI. Shakthi Vel",
-      "sub_title": "",
-      "profile_url": "https://cricheroes.in/player-profile/50202330/stats",
-      "profile_pic_url": "https://media.cricheroes.in/user_profile/default_user_profile_m.png?v=50202330",
       "is_captain": false,
       "is_verified": true
     },
