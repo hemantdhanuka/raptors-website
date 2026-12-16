@@ -3,9 +3,9 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1796556341089_9DaCHMt4ux8H.jpeg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-16T10:41:19Z",
+  "last_updated": "2026-12-16T20:38:39Z",
   "record": {
-    "matches": 126,
+    "matches": 127,
     "won": 76,
     "lost": 48,
     "draw": 0,
@@ -2231,11 +2231,11 @@
   "stats": [
     {
       "label": "Matches",
-      "value": "126"
+      "value": "127"
     },
     {
       "label": "Upcoming",
-      "value": "0"
+      "value": "1"
     },
     {
       "label": "Won",
