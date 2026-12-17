@@ -3,7 +3,7 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1796556341089_9DaCHMt4ux8H.jpeg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-17T04:01:04Z",
+  "last_updated": "2026-12-17T12:09:00Z",
   "record": {
     "matches": 127,
     "won": 76,
@@ -21,11 +21,11 @@
   ],
   "players": [
     {
-      "player_id": 253148,
-      "name": "Aman Bhatia",
-      "sub_title": "Batsman",
-      "profile_url": "https://cricheroes.in/player-profile/253148/stats",
-      "profile_pic_url": "https://media.cricheroes.in/user_profile/1743251260836_YEUFjQINdP71.jpg",
+      "player_id": 3760730,
+      "name": "Saurabh(SKP)",
+      "sub_title": "BAT,WK",
+      "profile_url": "https://cricheroes.in/player-profile/3760730/stats",
+      "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
       "is_captain": true,
       "is_verified": true
     },
@@ -44,6 +44,15 @@
       "sub_title": "",
       "profile_url": "https://cricheroes.in/player-profile/4103050/stats",
       "profile_pic_url": "https://media.cricheroes.in/default/user_profile.png",
+      "is_captain": false,
+      "is_verified": true
+    },
+    {
+      "player_id": 253148,
+      "name": "Aman Bhatia",
+      "sub_title": "Batsman",
+      "profile_url": "https://cricheroes.in/player-profile/253148/stats",
+      "profile_pic_url": "https://media.cricheroes.in/user_profile/1743251260836_YEUFjQINdP71.jpg",
       "is_captain": false,
       "is_verified": true
     },
@@ -395,15 +404,6 @@
       "sub_title": "Bowler",
       "profile_url": "https://cricheroes.in/player-profile/20270820/stats",
       "profile_pic_url": "https://media.cricheroes.in/user_profile/1753372948743_zuxyLcTZMUpm.jpg",
-      "is_captain": false,
-      "is_verified": true
-    },
-    {
-      "player_id": 3760730,
-      "name": "Saurabh(SKP)",
-      "sub_title": "BAT,WK",
-      "profile_url": "https://cricheroes.in/player-profile/3760730/stats",
-      "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
       "is_captain": false,
       "is_verified": true
     },
