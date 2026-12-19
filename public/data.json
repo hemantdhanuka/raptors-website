@@ -3,19 +3,19 @@
   "team_id": "5686590",
   "logo": "https://media.cricheroes.in/team_logo/1796556341089_9DaCHMt4ux8H.jpeg",
   "city": "Bengaluru (Bangalore)",
-  "last_updated": "2026-12-19T03:18:18Z",
+  "last_updated": "2026-12-19T11:16:35Z",
   "record": {
     "matches": 127,
-    "won": 76,
+    "won": 77,
     "lost": 48,
     "draw": 0,
     "nr": 2,
-    "win_pct": 61.3
+    "win_pct": 61.6
   },
   "form": [
-    "L",
     "W",
     "L",
+    "W",
     "L",
     "L"
   ],
@@ -463,6 +463,20 @@
     }
   ],
   "matches": [
+    {
+      "match_id": 28989948,
+      "tournament": "SE-BLR Winter Edition 2026",
+      "round": "League Matches",
+      "info": "Raptors vs SSF Lightning Boltz",
+      "opponent": "SSF Lightning Boltz",
+      "score": "SSF Lightning Boltz 200/7 vs RAPTORS 202/7",
+      "result": "RAPTORS won by 3 wickets",
+      "outcome": "W",
+      "url": "https://cricheroes.in/scorecard/28989948/scorecard",
+      "venue": "Champion Cricket Ground (CCG 1)",
+      "match_date": "2026-12-19",
+      "ball_type": "TENNIS"
+    },
     {
       "match_id": 28817751,
       "tournament": "SE-BLR Winter Edition 2026",
@@ -2239,7 +2253,7 @@
     },
     {
       "label": "Won",
-      "value": "76"
+      "value": "77"
     },
     {
       "label": "Lost",
@@ -2259,7 +2273,7 @@
     },
     {
       "label": "Win",
-      "value": "61.3%"
+      "value": "61.6%"
     },
     {
       "label": "Toss Won",
@@ -2287,7 +2301,7 @@
       {
         "player_id": 14781101,
         "player_name": "Hemant Dhanuka",
-        "stat": "2005 runs",
+        "stat": "2040 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1716108467882_xlhodlGtHk2x.jpeg",
         "rank": 2,
         "profile": "BATTING"
@@ -2311,7 +2325,7 @@
       {
         "player_id": 14330086,
         "player_name": "Kaarthik SR",
-        "stat": "1309 runs",
+        "stat": "1368 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1764329240207_gdRkYZGQlbPN.jpg",
         "rank": 5,
         "profile": "BATTING"
@@ -2319,7 +2333,7 @@
       {
         "player_id": 9465834,
         "player_name": "Vijay Jaat",
-        "stat": "1195 runs",
+        "stat": "1249 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1743221873878_MVFx8iPSH4QT.jpg",
         "rank": 6,
         "profile": "BATTING"
@@ -2343,7 +2357,7 @@
       {
         "player_id": 3760730,
         "player_name": "Saurabh(SKP)",
-        "stat": "781 runs",
+        "stat": "784 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
         "rank": 9,
         "profile": "BATTING"
@@ -2367,7 +2381,7 @@
       {
         "player_id": 3553271,
         "player_name": "Anupam Mishra",
-        "stat": "415 runs",
+        "stat": "448 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1742875719824_uqsTWBkRICwJ.jpg",
         "rank": 12,
         "profile": "BATTING"
@@ -2375,7 +2389,7 @@
       {
         "player_id": 15083128,
         "player_name": "Romi Sharma",
-        "stat": "379 runs",
+        "stat": "383 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1744347746920_QgMeUuBSlBoY.jpg",
         "rank": 13,
         "profile": "BATTING"
@@ -2645,11 +2659,27 @@
         "profile": "BATTING"
       },
       {
+        "player_id": 20119617,
+        "player_name": "Somu",
+        "stat": "6 runs",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1766051956212_A8SrsBGcjAFe.jpeg",
+        "rank": 47,
+        "profile": "BATTING"
+      },
+      {
+        "player_id": 22705239,
+        "player_name": "Arjun",
+        "stat": "5 runs",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1744304873146_oQLyZPKkRLVw.jpg",
+        "rank": 48,
+        "profile": "BATTING"
+      },
+      {
         "player_id": 4947912,
         "player_name": "Anurag Choudhary",
         "stat": "5 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1746525709294_WMr19Xta3gYX.jpeg",
-        "rank": 47,
+        "rank": 49,
         "profile": "BATTING"
       },
       {
@@ -2657,7 +2687,7 @@
         "player_name": "JD",
         "stat": "4 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1781356984357_AOLMEgf1Uw4S.jpeg",
-        "rank": 48,
+        "rank": 50,
         "profile": "BATTING"
       },
       {
@@ -2665,7 +2695,7 @@
         "player_name": "Gagan P",
         "stat": "4 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1766063343896_v2aaz3cOSFfg.jpg",
-        "rank": 49,
+        "rank": 51,
         "profile": "BATTING"
       },
       {
@@ -2673,15 +2703,7 @@
         "player_name": "Praneeth Reddy",
         "stat": "4 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1670129054342_W7hdPCokJ1i7.jpeg",
-        "rank": 50,
-        "profile": "BATTING"
-      },
-      {
-        "player_id": 20119617,
-        "player_name": "Somu",
-        "stat": "3 runs",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1766051956212_A8SrsBGcjAFe.jpeg",
-        "rank": 51,
+        "rank": 52,
         "profile": "BATTING"
       },
       {
@@ -2689,7 +2711,7 @@
         "player_name": "Piyush Singh",
         "stat": "3 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1792214103650_VlYNJQZZDRvF.jpg",
-        "rank": 52,
+        "rank": 53,
         "profile": "BATTING"
       },
       {
@@ -2697,7 +2719,7 @@
         "player_name": "Rahul N",
         "stat": "2 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1779516518946_xRimSdOPq2ds.jpg",
-        "rank": 53,
+        "rank": 54,
         "profile": "BATTING"
       },
       {
@@ -2705,7 +2727,7 @@
         "player_name": "Saket Kashyap",
         "stat": "1 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1667653232317_h8qwYTnSjtdX.jpg",
-        "rank": 54,
+        "rank": 55,
         "profile": "BATTING"
       },
       {
@@ -2713,7 +2735,7 @@
         "player_name": "Bikram",
         "stat": "1 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1768894680827_nlby8GV70aLm.jpg",
-        "rank": 55,
+        "rank": 56,
         "profile": "BATTING"
       },
       {
@@ -2721,14 +2743,6 @@
         "player_name": "Jai Kumar",
         "stat": "1 runs",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1779688741517_eVUZF816aFyX.jpeg",
-        "rank": 56,
-        "profile": "BATTING"
-      },
-      {
-        "player_id": 22705239,
-        "player_name": "Arjun",
-        "stat": "1 runs",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1744304873146_oQLyZPKkRLVw.jpg",
         "rank": 57,
         "profile": "BATTING"
       },
@@ -2777,7 +2791,7 @@
       {
         "player_id": 15083128,
         "player_name": "Romi Sharma",
-        "stat": "113 wkts",
+        "stat": "114 wkts",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1744347746920_QgMeUuBSlBoY.jpg",
         "rank": 2,
         "profile": "BOWLING"
@@ -2809,7 +2823,7 @@
       {
         "player_id": 3553271,
         "player_name": "Anupam Mishra",
-        "stat": "62 wkts",
+        "stat": "64 wkts",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1742875719824_uqsTWBkRICwJ.jpg",
         "rank": 6,
         "profile": "BOWLING"
@@ -2895,11 +2909,19 @@
         "profile": "BOWLING"
       },
       {
+        "player_id": 25191386,
+        "player_name": "Darshan Deshmane",
+        "stat": "8 wkts",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1701841818374_P9tHbeS770lR.jpeg",
+        "rank": 17,
+        "profile": "BOWLING"
+      },
+      {
         "player_id": 2150118,
         "player_name": "Pravi Sheela Prakashan",
         "stat": "8 wkts",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1680312796856_6EXJzfExR2He.jpeg",
-        "rank": 17,
+        "rank": 18,
         "profile": "BOWLING"
       },
       {
@@ -2907,14 +2929,6 @@
         "player_name": "Parth Shah",
         "stat": "7 wkts",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1753502834273_hrEs7RfBMvEk.jpeg",
-        "rank": 18,
-        "profile": "BOWLING"
-      },
-      {
-        "player_id": 25191386,
-        "player_name": "Darshan Deshmane",
-        "stat": "7 wkts",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1701841818374_P9tHbeS770lR.jpeg",
         "rank": 19,
         "profile": "BOWLING"
       },
@@ -3151,11 +3165,19 @@
         "profile": "BOWLING"
       },
       {
+        "player_id": 20119617,
+        "player_name": "Somu",
+        "stat": "1 wkts",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1766051956212_A8SrsBGcjAFe.jpeg",
+        "rank": 49,
+        "profile": "BOWLING"
+      },
+      {
         "player_id": 4146167,
         "player_name": "Sunny Nayak",
         "stat": "1 wkts",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1769254567784_UXGcGm0WXs1h.jpg",
-        "rank": 49,
+        "rank": 50,
         "profile": "BOWLING"
       }
     ],
@@ -3163,7 +3185,7 @@
       {
         "player_id": 3760730,
         "player_name": "Saurabh(SKP)",
-        "stat": "178 dismissals",
+        "stat": "179 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1796244904572_vOvEjLPLYOh0.jpeg",
         "rank": 1,
         "profile": "FIELDING"
@@ -3179,7 +3201,7 @@
       {
         "player_id": 19389187,
         "player_name": "Goutam Singh",
-        "stat": "74 dismissals",
+        "stat": "76 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1687461352276_rPkGxPQEjm6u.jpeg",
         "rank": 3,
         "profile": "FIELDING"
@@ -3227,7 +3249,7 @@
       {
         "player_id": 3553271,
         "player_name": "Anupam Mishra",
-        "stat": "33 dismissals",
+        "stat": "34 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1742875719824_uqsTWBkRICwJ.jpg",
         "rank": 9,
         "profile": "FIELDING"
@@ -3249,18 +3271,18 @@
         "profile": "FIELDING"
       },
       {
-        "player_id": 21350062,
-        "player_name": "Nitin Agarwal",
+        "player_id": 9465834,
+        "player_name": "Vijay Jaat",
         "stat": "22 dismissals",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1723598978715_FTKalrzz4Lh7.jpeg",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1743221873878_MVFx8iPSH4QT.jpg",
         "rank": 12,
         "profile": "FIELDING"
       },
       {
-        "player_id": 9465834,
-        "player_name": "Vijay Jaat",
-        "stat": "21 dismissals",
-        "profile_pic_url": "https://media.cricheroes.in/user_profile/1743221873878_MVFx8iPSH4QT.jpg",
+        "player_id": 21350062,
+        "player_name": "Nitin Agarwal",
+        "stat": "22 dismissals",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1723598978715_FTKalrzz4Lh7.jpeg",
         "rank": 13,
         "profile": "FIELDING"
       },
@@ -3473,11 +3495,19 @@
         "profile": "FIELDING"
       },
       {
+        "player_id": 20119617,
+        "player_name": "Somu",
+        "stat": "1 dismissals",
+        "profile_pic_url": "https://media.cricheroes.in/user_profile/1766051956212_A8SrsBGcjAFe.jpeg",
+        "rank": 40,
+        "profile": "FIELDING"
+      },
+      {
         "player_id": 4947912,
         "player_name": "Anurag Choudhary",
         "stat": "1 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1746525709294_WMr19Xta3gYX.jpeg",
-        "rank": 40,
+        "rank": 41,
         "profile": "FIELDING"
       },
       {
@@ -3485,7 +3515,7 @@
         "player_name": "Mayank Kumar",
         "stat": "1 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/default_user_profile_m.png?v=42352238",
-        "rank": 41,
+        "rank": 42,
         "profile": "FIELDING"
       },
       {
@@ -3493,7 +3523,7 @@
         "player_name": "Rahul N",
         "stat": "1 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1779516518946_xRimSdOPq2ds.jpg",
-        "rank": 42,
+        "rank": 43,
         "profile": "FIELDING"
       },
       {
@@ -3501,7 +3531,7 @@
         "player_name": "Saahil Cricket",
         "stat": "1 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1764328938659_KjeNzav20F91.jpeg",
-        "rank": 43,
+        "rank": 44,
         "profile": "FIELDING"
       },
       {
@@ -3509,7 +3539,7 @@
         "player_name": "Jai Kumar",
         "stat": "0 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1779688741517_eVUZF816aFyX.jpeg",
-        "rank": 44,
+        "rank": 45,
         "profile": "FIELDING"
       },
       {
@@ -3517,7 +3547,7 @@
         "player_name": "Piyush Singh",
         "stat": "0 dismissals",
         "profile_pic_url": "https://media.cricheroes.in/user_profile/1792214103650_VlYNJQZZDRvF.jpg",
-        "rank": 45,
+        "rank": 46,
         "profile": "FIELDING"
       }
     ]
